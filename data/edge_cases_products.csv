@@ -1,0 +1,17 @@
+id,product_name,price,merchant
+1,Samsung S23,3000,StoreA
+2,Samsung Galaxy S23,2800,StoreB
+3,סמסונג גלקסי S23,3100,StoreC
+4,Samsung Galaxy S23 128GB,2950,StoreD
+5,Samsung Galaxy S23 256GB,3350,StoreE
+6,Samsung S23 Ultra,4200,StoreF
+7,Samsung Galaxy S24,3600,StoreG
+8,Samsung Galaxy S23 FE,2600,StoreH
+9,Apple iPhone 14 128GB,3600,StoreA
+10,אייפון 14 128 גיגה,3500,StoreB
+11,Apple iPhone 14 256GB,3990,StoreC
+12,Apple iPhone 14 Pro,4700,StoreD
+13,Xiaomi Redmi Note 13,1200,StoreD
+14,שיאומי רדמי נוט 13,1180,StoreE
+15,Xiaomi Redmi Note 13 Pro,1700,StoreF
+16,Samzung Galaxi S23,3050,StoreTypo
